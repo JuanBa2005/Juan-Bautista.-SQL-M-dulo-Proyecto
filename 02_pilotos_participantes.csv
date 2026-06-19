@@ -1,0 +1,30 @@
+tipo_equipo,equipo,constructor,moto,numero,piloto,rondas
+Equipo de fábrica,Aprilia Racing,Aprilia,Aprilia RS-GP25,1,Jorge Martín,"4, 12-17, 22"
+Equipo de fábrica,Aprilia Racing,Aprilia,Aprilia RS-GP25,32,Lorenzo Savadori,"1-3, 5-11, 15, 19-21"
+Equipo de fábrica,Aprilia Racing,Aprilia,Aprilia RS-GP25,72,Marco Bezzecchi,Todas
+Equipo de fábrica,Ducati Lenovo Team,Ducati,Ducati Desmosedici GP25,11,Nicolò Bulega,21-22
+Equipo de fábrica,Ducati Lenovo Team,Ducati,Ducati Desmosedici GP25,51,Michele Pirro,19-20
+Equipo de fábrica,Ducati Lenovo Team,Ducati,Ducati Desmosedici GP25,63,Francesco Bagnaia,Todas
+Equipo de fábrica,Ducati Lenovo Team,Ducati,Ducati Desmosedici GP25,93,Marc Márquez,1-18
+Equipo de fábrica,Honda HRC Castrol,Honda,Honda RC213V,10,Luca Marini,"1-7, 11-22"
+"Equipo de fábrica, Equipo independiente","Honda HRC Castrol, HRC Test Team, LCR Honda IDEMITSU",Honda,Honda RC213V,30,Takaaki Nakagami,"6, 9, 12, 17"
+Equipo de fábrica,Honda HRC Castrol,Honda,Honda RC213V,36,Joan Mir,Todas
+Equipo de fábrica,"Honda HRC Castrol, HRC Test Team",Honda,Honda RC213V,41,Aleix Espargaró,"5, 7, 10, 15, 22"
+Equipo de fábrica,Red Bull KTM Factory Racing,KTM,KTM RC16,33,Brad Binder,Todas
+Equipo de fábrica,Red Bull KTM Factory Racing,KTM,KTM RC16,37,Pedro Acosta,Todas
+Equipo de fábrica,Monster Energy Yamaha MotoGP,Yamaha,Yamaha YZR-M1,20,Fabio Quartararo,Todas
+Equipo de fábrica,Monster Energy Yamaha MotoGP,Yamaha,Yamaha YZR-M1,42,Álex Rins,Todas
+"Equipo de fábrica, Equipo independiente","Yamaha Factory Racing, Prima Pramac Yamaha",Yamaha,Yamaha YZR-M1,7,Augusto Fernández,"3-5, 8, 12, 16, 20, 22"
+Equipo independiente,Trackhouse MotoGP Team,Aprilia,Aprilia RS-GP,25,Raúl Fernández,Todas
+Equipo independiente,Trackhouse MotoGP Team,Aprilia,Aprilia RS-GP,79,Ai Ogura,"1-7, 9-17, 20-22"
+Equipo independiente,Pertamina Enduro VR46 Racing Team,Ducati,Ducati Desmosedici GP24,21,Franco Morbidelli,"1-11, 13-22"
+Equipo independiente,Pertamina Enduro VR46 Racing Team,Ducati,Ducati Desmosedici GP25,49,Fabio Di Giannantonio,Todas
+Equipo independiente,BK8 Gresini Racing MotoGP,Ducati,Ducati Desmosedici GP24,54,Fermín Aldeguer,Todas
+Equipo independiente,BK8 Gresini Racing MotoGP,Ducati,Ducati Desmosedici GP24,73,Álex Márquez,Todas
+Equipo independiente,LCR Honda Castrol,Honda,Honda RC213V,5,Johann Zarco,Todas
+Equipo independiente,LCR Honda IDEMITSU,Honda,Honda RC213V,35,Somkiat Chantra,"1-5, 7-10, 15-22"
+Equipo independiente,Red Bull KTM Tech3,KTM,KTM RC16,12,Maverick Viñales,"1-11, 13, 15-18, 22"
+Equipo independiente,Red Bull KTM Tech3,KTM,KTM RC16,23,Enea Bastianini,Todas
+Equipo independiente,Red Bull KTM Tech3,KTM,KTM RC16,44,Pol Espargaró,"12, 14, 19-21"
+Equipo independiente,Prima Pramac Yamaha,Yamaha,Yamaha YZR-M1,43,Jack Miller,Todas
+Equipo independiente,Prima Pramac Yamaha,Yamaha,Yamaha YZR-M1,88,Miguel Oliveira,"1-2, 6-22"
